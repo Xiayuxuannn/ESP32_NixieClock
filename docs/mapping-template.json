@@ -1,0 +1,13 @@
+{
+  "_comment": "8 tubes x 11 symbols. Each row = [digit 0..9, decimal point]. Values are SEND-ORDER bit indices 0..95 (0 = first bit shifted into the 595 chain), or null if unused. Fill this in with the bit-walk test (tools/bitwalk_test.c), then use it with tools/display_sim.py --mapping.",
+  "tube_bits": [
+    [null, null, null, null, null, null, null, null, null, null, null],
+    [null, null, null, null, null, null, null, null, null, null, null],
+    [null, null, null, null, null, null, null, null, null, null, null],
+    [null, null, null, null, null, null, null, null, null, null, null],
+    [null, null, null, null, null, null, null, null, null, null, null],
+    [null, null, null, null, null, null, null, null, null, null, null],
+    [null, null, null, null, null, null, null, null, null, null, null],
+    [null, null, null, null, null, null, null, null, null, null, null]
+  ]
+}
